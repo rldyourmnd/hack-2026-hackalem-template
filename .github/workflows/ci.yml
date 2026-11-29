@@ -21,7 +21,7 @@ jobs:
       hosted-runner: ubuntu-26.04
       recipe: ci
       fetch-depth: 0
-      bun-version: '1.4.2'
+      bun-version: '1.4.5'
       uv-version: '0.12.13'
       tools: zizmor@1.32.0
       tool-assets: .github/source-tools.json
