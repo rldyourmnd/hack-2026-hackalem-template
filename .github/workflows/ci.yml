@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   native:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@7b32292d2be353574bb575524c3129e094ed1104 # v0.6.177
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@c63a570f042925497a02891b8a0a09ed49bf10b2 # v0.6.181
     permissions:
       contents: read
     with:
@@ -29,7 +29,7 @@ jobs:
       timeout-minutes: 20
 
   merge-stops:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@7b32292d2be353574bb575524c3129e094ed1104 # v0.6.177
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@c63a570f042925497a02891b8a0a09ed49bf10b2 # v0.6.181
     permissions:
       contents: read
 
