@@ -14,22 +14,22 @@ concurrency:
 
 jobs:
   native:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@7b32292d2be353574bb575524c3129e094ed1104 # v0.6.177
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@dda7fa9d75d637dc6ba955393cf4e1bda99e1d1b # v0.6.201
     permissions:
       contents: read
     with:
       hosted-runner: ubuntu-26.04
       recipe: ci
       fetch-depth: 0
-      bun-version: '1.4.2'
-      uv-version: '0.12.13'
-      tools: zizmor@1.32.0
+      bun-version: '1.4.5'
+      uv-version: '0.13.10'
+      tools: zizmor@1.33.1
       tool-assets: .github/source-tools.json
       images: true
       timeout-minutes: 20
 
   merge-stops:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@7b32292d2be353574bb575524c3129e094ed1104 # v0.6.177
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@dda7fa9d75d637dc6ba955393cf4e1bda99e1d1b # v0.6.201
     permissions:
       contents: read
 
